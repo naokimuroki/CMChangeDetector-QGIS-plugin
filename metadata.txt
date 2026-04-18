@@ -1,0 +1,17 @@
+[general]
+name=CMChangeDetector
+qgisMinimumVersion=3.44
+qgisMaximumVersion=3.44
+description=2時期画像のCM合成による画像の変化抽出
+about=CMChangeDetectorは、2時期の空中写真/衛星画像のCM合成(シアン・マゼンダカラー合成)による画像変化を抽出する画像生成プラグインです。
+version=1.0.1
+author=Forestgeo.info, Naoki Muroki
+email=naoki.muroki.84@forestgeo.info
+homepage=https://forestgeo.info/
+tracker=https://forestgeo.info/
+repository=https://github.com/naokimuroki/CMChangeDetector-QGIS-plugin
+category=Vector
+icon=icon.png
+tags=forest,satellite image,aerial photograph,森林,衛星画像,空中写真
+experimental=False
+deprecated=False

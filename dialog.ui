@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>CMChangeDetector</class>
+ <widget class="QDialog" name="CMChangeDetector">
+  <property name="geometry">
+   <rect><x>0</x><y>0</y><width>360</width><height>420</height></rect>
+  </property>
+  <property name="windowTitle">
+    <string>CMChangeDetector</string>
+  </property>
+  
+  <widget class="QGroupBox" name="groupA">
+   <property name="geometry">
+    <rect><x>10</x><y>10</y><width>340</width><height>100</height></rect>
+   </property>
+   <property name="title"><string>画像A</string></property>
+
+   <widget class="QComboBox" name="layerA">
+    <property name="geometry">
+     <rect><x>10</x><y>20</y><width>320</width><height>22</height></rect>
+    </property>
+   </widget>
+
+   <widget class="QCheckBox" name="aCanvas">
+    <property name="geometry">
+     <rect><x>10</x><y>50</y><width>150</width><height>16</height></rect>
+    </property>
+    <property name="text"><string>マップタイルを使用</string></property>
+   </widget>
+
+   <widget class="QPushButton" name="btnCaptureA">
+    <property name="geometry">
+     <rect><x>220</x><y>50</y><width>100</width><height>25</height></rect>
+    </property>
+    <property name="text"><string>画像Aを決定</string></property>
+   </widget>
+  </widget>
+
+  <widget class="QGroupBox" name="groupB">
+   <property name="geometry">
+    <rect><x>10</x><y>120</y><width>340</width><height>100</height></rect>
+   </property>
+   <property name="title"><string>画像B</string></property>
+
+   <widget class="QComboBox" name="layerB">
+    <property name="geometry">
+     <rect><x>10</x><y>20</y><width>320</width><height>22</height></rect>
+    </property>
+   </widget>
+
+   <widget class="QCheckBox" name="bCanvas">
+    <property name="geometry">
+     <rect><x>10</x><y>50</y><width>150</width><height>16</height></rect>
+    </property>
+    <property name="text"><string>マップタイルを使用</string></property>
+   </widget>
+
+   <widget class="QPushButton" name="btnCaptureB">
+    <property name="geometry">
+     <rect><x>220</x><y>50</y><width>100</width><height>25</height></rect>
+    </property>
+    <property name="text"><string>画像Bを決定</string></property>
+   </widget>
+  </widget>
+
+  <widget class="QGroupBox" name="groupOutput">
+   <property name="geometry">
+    <rect><x>10</x><y>230</y><width>340</width><height>120</height></rect>
+   </property>
+   <property name="title"><string>出力</string></property>
+
+   <widget class="QCheckBox" name="chkCM">
+    <property name="geometry">
+     <rect><x>10</x><y>20</y><width>150</width><height>16</height></rect>
+    </property>
+    <property name="text"><string>CM合成</string></property>
+   </widget>
+
+   <widget class="QCheckBox" name="chkDiff">
+    <property name="geometry">
+     <rect><x>10</x><y>40</y><width>150</width><height>16</height></rect>
+    </property>
+    <property name="text"><string>差分強調</string></property>
+   </widget>
+
+   <widget class="QLineEdit" name="outputDir">
+    <property name="geometry">
+     <rect><x>10</x><y>70</y><width>240</width><height>22</height></rect>
+    </property>
+   </widget>
+
+   <widget class="QPushButton" name="btnBrowse">
+    <property name="geometry">
+     <rect><x>260</x><y>70</y><width>70</width><height>22</height></rect>
+    </property>
+    <property name="text"><string>参照</string></property>
+   </widget>
+  </widget>
+
+  <widget class="QLabel" name="zoomLabel">
+   <property name="geometry">
+    <rect><x>10</x><y>360</y><width>200</width><height>20</height></rect>
+   </property>
+  </widget>
+
+  <widget class="QPushButton" name="runButton">
+   <property name="geometry">
+    <rect><x>260</x><y>360</y><width>80</width><height>30</height></rect>
+   </property>
+   <property name="text"><string>Run</string></property>
+  </widget>
+
+ </widget>
+</ui>
